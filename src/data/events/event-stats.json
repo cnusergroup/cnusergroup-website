@@ -1,10 +1,10 @@
 {
   "totalEvents": 262,
-  "upcomingEvents": 2,
-  "pastEvents": 260,
+  "upcomingEvents": 1,
+  "pastEvents": 261,
   "cityDistribution": {
-    "hefei": 11,
     "guangzhou": 6,
+    "hefei": 11,
     "shanghai": 33,
     "shenzhen": 32,
     "nanjing": 5,
@@ -19,9 +19,9 @@
     "changji": 2
   },
   "engagementMetrics": {
-    "totalViews": 1108328,
-    "totalFavorites": 31223,
-    "averageViews": 4230,
+    "totalViews": 1108927,
+    "totalFavorites": 31227,
+    "averageViews": 4233,
     "averageFavorites": 119,
     "topViewedEvents": [
       {
@@ -32,7 +32,7 @@
       {
         "id": "9872593983600",
         "title": "Community Day 2026  深圳",
-        "views": 63954
+        "views": 64150
       },
       {
         "id": "3806075715500",
@@ -47,7 +47,7 @@
       {
         "id": "1886960427411",
         "title": "What If Lab万一实验室AI 硬件创意黑客松",
-        "views": 17048
+        "views": 17093
       }
     ],
     "topFavoritedEvents": [
@@ -110,7 +110,7 @@
     "2022/": 57,
     "2021/": 2
   },
-  "lastUpdated": "2026-11-28T00:50:32.001Z",
+  "lastUpdated": "2026-11-28T23:05:56.021Z",
   "processing": {
     "totalRawEvents": 262,
     "duplicatesRemoved": 0,
@@ -122,10 +122,10 @@
     "processedEvents": 262,
     "citiesWithEvents": 14,
     "dataQualityScore": 100,
-    "processedAt": "2026-11-28T00:50:32.002Z"
+    "processedAt": "2026-11-28T23:05:56.023Z"
   },
   "qualityReport": {
-    "timestamp": "2026-11-28T00:50:32.002Z",
+    "timestamp": "2026-11-28T23:05:56.023Z",
     "summary": {
       "originalEventCount": 262,
       "finalEventCount": 262,
