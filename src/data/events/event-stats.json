@@ -19,9 +19,9 @@
     "changji": 2
   },
   "engagementMetrics": {
-    "totalViews": 1108927,
-    "totalFavorites": 31227,
-    "averageViews": 4233,
+    "totalViews": 1129296,
+    "totalFavorites": 31244,
+    "averageViews": 4310,
     "averageFavorites": 119,
     "topViewedEvents": [
       {
@@ -32,7 +32,12 @@
       {
         "id": "9872593983600",
         "title": "Community Day 2026  深圳",
-        "views": 64150
+        "views": 65038
+      },
+      {
+        "id": "1886960427411",
+        "title": "What If Lab万一实验室AI 硬件创意黑客松",
+        "views": 28136
       },
       {
         "id": "3806075715500",
@@ -43,11 +48,6 @@
         "id": "3721674476500",
         "title": "云上聚力, 智见未来 生成式 AI 与云原生大会亚马逊云科技 Community Day 成都站",
         "views": 19087
-      },
-      {
-        "id": "1886960427411",
-        "title": "What If Lab万一实验室AI 硬件创意黑客松",
-        "views": 17093
       }
     ],
     "topFavoritedEvents": [
@@ -110,7 +110,7 @@
     "2022/": 57,
     "2021/": 2
   },
-  "lastUpdated": "2026-11-28T23:05:56.021Z",
+  "lastUpdated": "2026-11-29T23:29:04.717Z",
   "processing": {
     "totalRawEvents": 262,
     "duplicatesRemoved": 0,
@@ -122,10 +122,10 @@
     "processedEvents": 262,
     "citiesWithEvents": 14,
     "dataQualityScore": 100,
-    "processedAt": "2026-11-28T23:05:56.023Z"
+    "processedAt": "2026-11-29T23:29:04.719Z"
   },
   "qualityReport": {
-    "timestamp": "2026-11-28T23:05:56.023Z",
+    "timestamp": "2026-11-29T23:29:04.719Z",
     "summary": {
       "originalEventCount": 262,
       "finalEventCount": 262,
