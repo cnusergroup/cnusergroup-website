@@ -19,9 +19,9 @@
     "changji": 2
   },
   "engagementMetrics": {
-    "totalViews": 1133228,
-    "totalFavorites": 31256,
-    "averageViews": 4325,
+    "totalViews": 1134189,
+    "totalFavorites": 31262,
+    "averageViews": 4329,
     "averageFavorites": 119,
     "topViewedEvents": [
       {
@@ -32,12 +32,12 @@
       {
         "id": "9872593983600",
         "title": "Community Day 2026  深圳",
-        "views": 65094
+        "views": 65510
       },
       {
         "id": "1886960427411",
         "title": "What If Lab万一实验室AI 硬件创意黑客松",
-        "views": 28200
+        "views": 28245
       },
       {
         "id": "3806075715500",
@@ -110,10 +110,10 @@
     "2022/": 57,
     "2021/": 2
   },
-  "lastUpdated": "2026-12-01T08:21:53.871Z",
+  "lastUpdated": "2026-12-02T14:43:26.265Z",
   "processing": {
-    "totalRawEvents": 272,
-    "duplicatesRemoved": 10,
+    "totalRawEvents": 262,
+    "duplicatesRemoved": 0,
     "eventsAfterDeduplication": 262,
     "eventsCleaned": 72,
     "validEvents": 262,
@@ -122,24 +122,20 @@
     "processedEvents": 262,
     "citiesWithEvents": 14,
     "dataQualityScore": 100,
-    "processedAt": "2026-12-01T08:21:53.872Z"
+    "processedAt": "2026-12-02T14:43:26.267Z"
   },
   "qualityReport": {
-    "timestamp": "2026-12-01T08:21:53.872Z",
+    "timestamp": "2026-12-02T14:43:26.266Z",
     "summary": {
-      "originalEventCount": 272,
+      "originalEventCount": 262,
       "finalEventCount": 262,
       "dataQualityScore": 100,
       "processingSteps": {
         "deduplication": {
-          "originalCount": 272,
+          "originalCount": 262,
           "uniqueCount": 262,
-          "duplicateCount": 10,
-          "duplicateReasons": {
-            "Duplicate ID": 10,
-            "Duplicate URL": 10,
-            "Duplicate title, time and location": 10
-          }
+          "duplicateCount": 0,
+          "duplicateReasons": {}
         },
         "cleaning": {
           "totalEvents": 262,
@@ -283,119 +279,17 @@
           ]
         }
       ],
-      "duplicates": [
-        {
-          "eventId": "6886124412911",
-          "title": "灵感开笼 FRESHLY BUILT｜2026 UG Community Day 广州站",
-          "reasons": [
-            "Duplicate ID",
-            "Duplicate URL",
-            "Duplicate title, time and location"
-          ]
-        },
-        {
-          "eventId": "2888099108711",
-          "title": "星火之夜 · 智能体的2027 —— AI Agent 的落地、机会与想象",
-          "reasons": [
-            "Duplicate ID",
-            "Duplicate URL",
-            "Duplicate title, time and location"
-          ]
-        },
-        {
-          "eventId": "1886960427411",
-          "title": "What If Lab｜万一实验室——AI 硬件创意黑客松",
-          "reasons": [
-            "Duplicate ID",
-            "Duplicate URL",
-            "Duplicate title, time and location"
-          ]
-        },
-        {
-          "eventId": "4886704627700",
-          "title": "AlOps 与 AgentOps 深圳 • 深度交流会",
-          "reasons": [
-            "Duplicate ID",
-            "Duplicate URL",
-            "Duplicate title, time and location"
-          ]
-        },
-        {
-          "eventId": "3886397141111",
-          "title": "让数据开口：Amazon Quick 智能数据分析实战",
-          "reasons": [
-            "Duplicate ID",
-            "Duplicate URL",
-            "Duplicate title, time and location"
-          ]
-        },
-        {
-          "eventId": "4883737638211",
-          "title": "当智能体成为主力军，Infra 和我们应该如何进化？",
-          "reasons": [
-            "Duplicate ID",
-            "Duplicate URL",
-            "Duplicate title, time and location"
-          ]
-        },
-        {
-          "eventId": "1884806413500",
-          "title": "AI 都会上云了，你呢？—— 亚马逊云科技 云与 AI 实战工作坊",
-          "reasons": [
-            "Duplicate ID",
-            "Duplicate URL",
-            "Duplicate title, time and location"
-          ]
-        },
-        {
-          "eventId": "6882536140700",
-          "title": "AI 智能体：机器人复杂数据分析与可视化",
-          "reasons": [
-            "Duplicate ID",
-            "Duplicate URL",
-            "Duplicate title, time and location"
-          ]
-        },
-        {
-          "eventId": "9872593983600",
-          "title": "Community Day 2026 · 深圳",
-          "reasons": [
-            "Duplicate ID",
-            "Duplicate URL",
-            "Duplicate title, time and location"
-          ]
-        },
-        {
-          "eventId": "1880655786511",
-          "title": "AIOps and AgentOps Day —— 北京 · 可观测、AIOps 与 AgentOps 闭门交流会",
-          "reasons": [
-            "Duplicate ID",
-            "Duplicate URL",
-            "Duplicate title, time and location"
-          ]
-        }
-      ]
+      "duplicates": []
     },
     "statistics": {
       "commonIssues": {
         "Very short title (might be incomplete)": 17
       },
-      "duplicateReasons": {
-        "Duplicate ID": 10,
-        "Duplicate URL": 10,
-        "Duplicate title, time and location": 10
-      },
+      "duplicateReasons": {},
       "cleaningActions": {
         "Cleaned title": 72
       }
     },
-    "recommendations": [
-      {
-        "priority": "medium",
-        "category": "data_quality",
-        "message": "10 duplicate events were removed",
-        "action": "Improve scraping logic to prevent duplicates"
-      }
-    ]
+    "recommendations": []
   }
 }
