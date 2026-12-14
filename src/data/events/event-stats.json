@@ -19,9 +19,9 @@
     "changji": 2
   },
   "engagementMetrics": {
-    "totalViews": 1144645,
-    "totalFavorites": 31364,
-    "averageViews": 4369,
+    "totalViews": 1146220,
+    "totalFavorites": 31393,
+    "averageViews": 4375,
     "averageFavorites": 120,
     "topViewedEvents": [
       {
@@ -32,12 +32,12 @@
       {
         "id": "9872593983600",
         "title": "Community Day 2026  深圳",
-        "views": 67642
+        "views": 67694
       },
       {
         "id": "1886960427411",
         "title": "What If Lab万一实验室AI 硬件创意黑客松",
-        "views": 28612
+        "views": 28650
       },
       {
         "id": "3806075715500",
@@ -110,7 +110,7 @@
     "2022/": 57,
     "2021/": 2
   },
-  "lastUpdated": "2026-12-13T07:12:08.558Z",
+  "lastUpdated": "2026-12-14T07:17:14.741Z",
   "processing": {
     "totalRawEvents": 262,
     "duplicatesRemoved": 0,
@@ -122,10 +122,10 @@
     "processedEvents": 262,
     "citiesWithEvents": 14,
     "dataQualityScore": 100,
-    "processedAt": "2026-12-13T07:12:08.560Z"
+    "processedAt": "2026-12-14T07:17:14.742Z"
   },
   "qualityReport": {
-    "timestamp": "2026-12-13T07:12:08.560Z",
+    "timestamp": "2026-12-14T07:17:14.742Z",
     "summary": {
       "originalEventCount": 262,
       "finalEventCount": 262,
