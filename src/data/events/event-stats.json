@@ -1,9 +1,10 @@
 {
-  "totalEvents": 262,
-  "upcomingEvents": 1,
+  "totalEvents": 263,
+  "upcomingEvents": 2,
   "pastEvents": 261,
   "cityDistribution": {
     "guangzhou": 6,
+    "lanzhou": 7,
     "hefei": 11,
     "shanghai": 33,
     "shenzhen": 32,
@@ -11,7 +12,6 @@
     "chengdu": 39,
     "xian": 14,
     "beijing": 39,
-    "lanzhou": 6,
     "hangzhou": 7,
     "wuhan": 13,
     "fuzhou": 3,
@@ -19,35 +19,35 @@
     "changji": 2
   },
   "engagementMetrics": {
-    "totalViews": 1146220,
-    "totalFavorites": 31393,
-    "averageViews": 4375,
+    "totalViews": 1152190,
+    "totalFavorites": 31444,
+    "averageViews": 4381,
     "averageFavorites": 120,
     "topViewedEvents": [
       {
         "id": "6857607994600",
         "title": "杭州亚马逊云科技 User Group Community 2026Summer",
-        "views": 71183
+        "views": 71558
       },
       {
         "id": "9872593983600",
         "title": "Community Day 2026  深圳",
-        "views": 67694
+        "views": 68007
       },
       {
         "id": "1886960427411",
         "title": "What If Lab万一实验室AI 硬件创意黑客松",
-        "views": 28650
+        "views": 28716
       },
       {
         "id": "3806075715500",
         "title": "Community Day 北京站开发者们的夏日聚会",
-        "views": 23869
+        "views": 24005
       },
       {
         "id": "3721674476500",
         "title": "云上聚力, 智见未来 生成式 AI 与云原生大会亚马逊云科技 Community Day 成都站",
-        "views": 19197
+        "views": 19207
       }
     ],
     "topFavoritedEvents": [
@@ -79,16 +79,16 @@
     ]
   },
   "mappingStats": {
-    "totalEvents": 262,
-    "mappedEvents": 213,
+    "totalEvents": 263,
+    "mappedEvents": 214,
     "unmappedEvents": 49,
     "mappingsByConfidence": {
-      "high": 213,
+      "high": 214,
       "medium": 0,
       "low": 0
     },
     "mappingsByType": {
-      "province": 213
+      "province": 214
     },
     "unmappedLocations": [
       "广东东莞",
@@ -103,50 +103,50 @@
     ]
   },
   "timeDistribution": {
-    "2026/": 52,
+    "2026/": 53,
     "2025/": 63,
     "2024/": 49,
     "2023/": 39,
     "2022/": 57,
     "2021/": 2
   },
-  "lastUpdated": "2026-12-14T07:17:14.741Z",
+  "lastUpdated": "2026-12-15T13:43:23.809Z",
   "processing": {
-    "totalRawEvents": 262,
+    "totalRawEvents": 263,
     "duplicatesRemoved": 0,
-    "eventsAfterDeduplication": 262,
+    "eventsAfterDeduplication": 263,
     "eventsCleaned": 72,
-    "validEvents": 262,
+    "validEvents": 263,
     "invalidEvents": 0,
     "warningEvents": 17,
-    "processedEvents": 262,
+    "processedEvents": 263,
     "citiesWithEvents": 14,
     "dataQualityScore": 100,
-    "processedAt": "2026-12-14T07:17:14.742Z"
+    "processedAt": "2026-12-15T13:43:23.810Z"
   },
   "qualityReport": {
-    "timestamp": "2026-12-14T07:17:14.742Z",
+    "timestamp": "2026-12-15T13:43:23.810Z",
     "summary": {
-      "originalEventCount": 262,
-      "finalEventCount": 262,
+      "originalEventCount": 263,
+      "finalEventCount": 263,
       "dataQualityScore": 100,
       "processingSteps": {
         "deduplication": {
-          "originalCount": 262,
-          "uniqueCount": 262,
+          "originalCount": 263,
+          "uniqueCount": 263,
           "duplicateCount": 0,
           "duplicateReasons": {}
         },
         "cleaning": {
-          "totalEvents": 262,
+          "totalEvents": 263,
           "cleanedEvents": 72,
           "cleaningStats": {
             "Cleaned title": 72
           }
         },
         "validation": {
-          "totalEvents": 262,
-          "validEvents": 262,
+          "totalEvents": 263,
+          "validEvents": 263,
           "invalidEvents": 0,
           "warningEvents": 17,
           "commonIssues": {
