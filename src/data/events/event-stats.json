@@ -1,10 +1,10 @@
 {
   "totalEvents": 263,
-  "upcomingEvents": 2,
-  "pastEvents": 261,
+  "upcomingEvents": 1,
+  "pastEvents": 262,
   "cityDistribution": {
-    "guangzhou": 6,
     "lanzhou": 7,
+    "guangzhou": 6,
     "hefei": 11,
     "shanghai": 33,
     "shenzhen": 32,
@@ -19,9 +19,9 @@
     "changji": 2
   },
   "engagementMetrics": {
-    "totalViews": 1158229,
-    "totalFavorites": 31600,
-    "averageViews": 4404,
+    "totalViews": 1161454,
+    "totalFavorites": 31661,
+    "averageViews": 4416,
     "averageFavorites": 120,
     "topViewedEvents": [
       {
@@ -32,22 +32,22 @@
       {
         "id": "9872593983600",
         "title": "Community Day 2026  深圳",
-        "views": 68191
+        "views": 68275
       },
       {
         "id": "1886960427411",
         "title": "What If Lab万一实验室AI 硬件创意黑客松",
-        "views": 28781
+        "views": 28791
+      },
+      {
+        "id": "6886124412911",
+        "title": "灵感开笼 FRESHLY BUILT2026 UG Community Day 广州站",
+        "views": 24925
       },
       {
         "id": "3806075715500",
         "title": "Community Day 北京站开发者们的夏日聚会",
         "views": 24005
-      },
-      {
-        "id": "6886124412911",
-        "title": "灵感开笼 FRESHLY BUILT2026 UG Community Day 广州站",
-        "views": 21828
       }
     ],
     "topFavoritedEvents": [
@@ -72,9 +72,9 @@
         "favorites": 784
       },
       {
-        "id": "1886960427411",
-        "title": "What If Lab万一实验室AI 硬件创意黑客松",
-        "favorites": 440
+        "id": "6886124412911",
+        "title": "灵感开笼 FRESHLY BUILT2026 UG Community Day 广州站",
+        "favorites": 487
       }
     ]
   },
@@ -110,7 +110,7 @@
     "2022/": 57,
     "2021/": 2
   },
-  "lastUpdated": "2026-12-17T21:37:37.493Z",
+  "lastUpdated": "2026-12-18T21:25:22.264Z",
   "processing": {
     "totalRawEvents": 263,
     "duplicatesRemoved": 0,
@@ -122,10 +122,10 @@
     "processedEvents": 263,
     "citiesWithEvents": 14,
     "dataQualityScore": 100,
-    "processedAt": "2026-12-17T21:37:37.495Z"
+    "processedAt": "2026-12-18T21:25:22.265Z"
   },
   "qualityReport": {
-    "timestamp": "2026-12-17T21:37:37.495Z",
+    "timestamp": "2026-12-18T21:25:22.265Z",
     "summary": {
       "originalEventCount": 263,
       "finalEventCount": 263,

@@ -1,28 +1,5 @@
 [
   {
-    "id": "6886124412911",
-    "title": "灵感开笼 FRESHLY BUILT2026 UG Community Day 广州站",
-    "time": "2026/12/19 周六 09:30",
-    "location": "广东广州",
-    "url": "https://usergroup.huodongxing.com/event/6886124412911",
-    "imageUrl": "https://cdn.huodongxing.com/logo/202611/6886124412911/666153648356973.jpg",
-    "status": "upcoming",
-    "views": 21828,
-    "favorites": 426,
-    "scrapedAt": "2026-12-17T21:37:27.663Z",
-    "sort": 1,
-    "localImage": "6886124412911.jpg",
-    "cityMappings": [
-      "guangzhou"
-    ],
-    "slug": "灵感开笼-freshly-built2026-ug-community-day-广州站-6886124412911",
-    "tags": [
-      "community"
-    ],
-    "isUpcoming": true,
-    "formattedDate": "2026年12月19日 09:30"
-  },
-  {
     "id": "7891728377400",
     "title": "智能无休：用 AgentCore 搭建一支永不打烊的 AI 客服团队",
     "time": "2026/12/23 周三 14:00",
@@ -30,10 +7,10 @@
     "url": "https://usergroup.huodongxing.com/event/7891728377400",
     "imageUrl": "https://cdn.huodongxing.com/logo/202612/7891728377400/996192557855111.jpg",
     "status": "upcoming",
-    "views": 631,
+    "views": 655,
     "favorites": 63,
-    "scrapedAt": "2026-12-17T21:37:27.663Z",
-    "sort": 2,
+    "scrapedAt": "2026-12-18T21:25:12.883Z",
+    "sort": 1,
     "localImage": "7891728377400.jpg",
     "cityMappings": [
       "lanzhou"
@@ -46,6 +23,29 @@
     "formattedDate": "2026年12月23日 14:00"
   },
   {
+    "id": "6886124412911",
+    "title": "灵感开笼 FRESHLY BUILT2026 UG Community Day 广州站",
+    "time": "2026/12/19 周六 09:30",
+    "location": "广东广州",
+    "url": "https://usergroup.huodongxing.com/event/6886124412911",
+    "imageUrl": "https://cdn.huodongxing.com/logo/202611/6886124412911/666153648356973.jpg",
+    "status": "ended",
+    "views": 24925,
+    "favorites": 487,
+    "scrapedAt": "2026-12-18T21:25:12.883Z",
+    "sort": 2,
+    "localImage": "6886124412911.jpg",
+    "cityMappings": [
+      "guangzhou"
+    ],
+    "slug": "灵感开笼-freshly-built2026-ug-community-day-广州站-6886124412911",
+    "tags": [
+      "community"
+    ],
+    "isUpcoming": false,
+    "formattedDate": "2026年12月19日 09:30"
+  },
+  {
     "id": "2888099108711",
     "title": "星火之夜  智能体的2027  AI Agent 的落地机会与想象",
     "time": "2026/11/29 周日 18:00",
@@ -53,9 +53,9 @@
     "url": "https://usergroup.huodongxing.com/event/2888099108711",
     "imageUrl": "https://cdn.huodongxing.com/logo/202611/2888099108711/396168030070956.jpg",
     "status": "ended",
-    "views": 1787,
+    "views": 1792,
     "favorites": 76,
-    "scrapedAt": "2026-12-17T21:37:27.663Z",
+    "scrapedAt": "2026-12-18T21:25:12.883Z",
     "sort": 3,
     "localImage": "2888099108711.jpg",
     "cityMappings": [
@@ -76,9 +76,9 @@
     "url": "https://usergroup.huodongxing.com/event/1886960427411",
     "imageUrl": "https://cdn.huodongxing.com/logo/202611/1886960427411/886159447415347.jpg",
     "status": "ended",
-    "views": 28781,
+    "views": 28791,
     "favorites": 440,
-    "scrapedAt": "2026-12-17T21:37:27.663Z",
+    "scrapedAt": "2026-12-18T21:25:12.883Z",
     "sort": 4,
     "localImage": "1886960427411.jpg",
     "cityMappings": [
@@ -101,7 +101,7 @@
     "status": "ended",
     "views": 15430,
     "favorites": 343,
-    "scrapedAt": "2026-12-17T21:37:27.663Z",
+    "scrapedAt": "2026-12-18T21:25:12.883Z",
     "sort": 5,
     "localImage": "4886704627700.jpg",
     "cityMappings": [
@@ -122,7 +122,7 @@
     "status": "ended",
     "views": 2363,
     "favorites": 69,
-    "scrapedAt": "2026-12-17T21:37:27.663Z",
+    "scrapedAt": "2026-12-18T21:25:12.883Z",
     "sort": 6,
     "localImage": "3886397141111.jpg",
     "cityMappings": [
@@ -145,7 +145,7 @@
     "status": "ended",
     "views": 3271,
     "favorites": 120,
-    "scrapedAt": "2026-12-17T21:37:27.663Z",
+    "scrapedAt": "2026-12-18T21:25:12.883Z",
     "sort": 7,
     "localImage": "4883737638211.jpg",
     "cityMappings": [
@@ -166,7 +166,7 @@
     "status": "ended",
     "views": 2082,
     "favorites": 154,
-    "scrapedAt": "2026-12-17T21:37:27.663Z",
+    "scrapedAt": "2026-12-18T21:25:12.883Z",
     "sort": 8,
     "localImage": "1884806413500.jpg",
     "cityMappings": [
@@ -188,9 +188,9 @@
     "url": "https://usergroup.huodongxing.com/event/6882536140700",
     "imageUrl": "https://cdn.huodongxing.com/logo/202610/6882536140700/976129642501192.jpg",
     "status": "ended",
-    "views": 2777,
+    "views": 2782,
     "favorites": 36,
-    "scrapedAt": "2026-12-17T21:37:27.663Z",
+    "scrapedAt": "2026-12-18T21:25:12.883Z",
     "sort": 9,
     "localImage": "6882536140700.jpg",
     "cityMappings": [
@@ -211,9 +211,9 @@
     "url": "https://usergroup.huodongxing.com/event/9872593983600",
     "imageUrl": "https://cdn.huodongxing.com/logo/202608/9872593983600/946097898834170.jpg",
     "status": "ended",
-    "views": 68191,
+    "views": 68275,
     "favorites": 1390,
-    "scrapedAt": "2026-12-17T21:37:27.663Z",
+    "scrapedAt": "2026-12-18T21:25:12.883Z",
     "sort": 10,
     "localImage": "9872593983600.jpg",
     "cityMappings": [
