@@ -887,7 +887,7 @@
       }
     ],
     "eventCount": 39,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "shanghai",
@@ -1607,7 +1607,7 @@
         "status": "ended",
         "views": 2787,
         "favorites": 36,
-        "scrapedAt": "2026-12-19T20:42:13.023Z",
+        "scrapedAt": "2026-12-20T20:54:20.309Z",
         "sort": 9,
         "localImage": "6882536140700.jpg",
         "cityMappings": [
@@ -1628,9 +1628,9 @@
         "url": "https://usergroup.huodongxing.com/event/1886960427411",
         "imageUrl": "https://cdn.huodongxing.com/logo/202611/1886960427411/886159447415347.jpg",
         "status": "ended",
-        "views": 28806,
+        "views": 28817,
         "favorites": 440,
-        "scrapedAt": "2026-12-19T20:42:13.023Z",
+        "scrapedAt": "2026-12-20T20:54:20.309Z",
         "sort": 4,
         "localImage": "1886960427411.jpg",
         "cityMappings": [
@@ -1645,7 +1645,7 @@
       }
     ],
     "eventCount": 33,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "shenzhen",
@@ -2342,9 +2342,9 @@
         "url": "https://usergroup.huodongxing.com/event/9872593983600",
         "imageUrl": "https://cdn.huodongxing.com/logo/202608/9872593983600/946097898834170.jpg",
         "status": "ended",
-        "views": 68348,
+        "views": 68434,
         "favorites": 1390,
-        "scrapedAt": "2026-12-19T20:42:13.023Z",
+        "scrapedAt": "2026-12-20T20:54:20.309Z",
         "sort": 10,
         "localImage": "9872593983600.jpg",
         "cityMappings": [
@@ -2367,7 +2367,7 @@
         "status": "ended",
         "views": 15435,
         "favorites": 343,
-        "scrapedAt": "2026-12-19T20:42:13.023Z",
+        "scrapedAt": "2026-12-20T20:54:20.309Z",
         "sort": 5,
         "localImage": "4886704627700.jpg",
         "cityMappings": [
@@ -2380,7 +2380,7 @@
       }
     ],
     "eventCount": 32,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "wuhan",
@@ -2679,7 +2679,7 @@
       }
     ],
     "eventCount": 13,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "xian",
@@ -2982,9 +2982,9 @@
         "url": "https://usergroup.huodongxing.com/event/1884806413500",
         "imageUrl": "https://cdn.huodongxing.com/logo/202610/1884806413500/856144856244161.jpg",
         "status": "ended",
-        "views": 2082,
+        "views": 2087,
         "favorites": 154,
-        "scrapedAt": "2026-12-19T20:42:13.023Z",
+        "scrapedAt": "2026-12-20T20:54:20.309Z",
         "sort": 8,
         "localImage": "1884806413500.jpg",
         "cityMappings": [
@@ -3000,7 +3000,7 @@
       }
     ],
     "eventCount": 14,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "changji",
@@ -3052,7 +3052,7 @@
       }
     ],
     "eventCount": 2,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "chengdu",
@@ -3937,7 +3937,7 @@
         "status": "ended",
         "views": 3271,
         "favorites": 120,
-        "scrapedAt": "2026-12-19T20:42:13.023Z",
+        "scrapedAt": "2026-12-20T20:54:20.309Z",
         "sort": 7,
         "localImage": "4883737638211.jpg",
         "cityMappings": [
@@ -3950,7 +3950,7 @@
       }
     ],
     "eventCount": 39,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "lanzhou",
@@ -3964,9 +3964,9 @@
         "url": "https://usergroup.huodongxing.com/event/7891728377400",
         "imageUrl": "https://cdn.huodongxing.com/logo/202612/7891728377400/996192557855111.jpg",
         "status": "upcoming",
-        "views": 691,
-        "favorites": 64,
-        "scrapedAt": "2026-12-19T20:42:13.023Z",
+        "views": 738,
+        "favorites": 65,
+        "scrapedAt": "2026-12-20T20:54:20.309Z",
         "sort": 1,
         "localImage": "7891728377400.jpg",
         "cityMappings": [
@@ -4118,7 +4118,7 @@
       }
     ],
     "eventCount": 7,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "guangzhou",
@@ -4248,9 +4248,9 @@
         "url": "https://usergroup.huodongxing.com/event/6886124412911",
         "imageUrl": "https://cdn.huodongxing.com/logo/202611/6886124412911/666153648356973.jpg",
         "status": "ended",
-        "views": 29116,
+        "views": 28998,
         "favorites": 516,
-        "scrapedAt": "2026-12-19T20:42:13.023Z",
+        "scrapedAt": "2026-12-20T20:54:20.309Z",
         "sort": 2,
         "localImage": "6886124412911.jpg",
         "cityMappings": [
@@ -4265,7 +4265,7 @@
       }
     ],
     "eventCount": 6,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "fuzhou",
@@ -4336,7 +4336,7 @@
       }
     ],
     "eventCount": 3,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "hangzhou",
@@ -4501,7 +4501,7 @@
       }
     ],
     "eventCount": 7,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "zhangjiakou",
@@ -4577,7 +4577,7 @@
       }
     ],
     "eventCount": 3,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "hefei",
@@ -4816,9 +4816,9 @@
         "url": "https://usergroup.huodongxing.com/event/2888099108711",
         "imageUrl": "https://cdn.huodongxing.com/logo/202611/2888099108711/396168030070956.jpg",
         "status": "ended",
-        "views": 1797,
+        "views": 1807,
         "favorites": 76,
-        "scrapedAt": "2026-12-19T20:42:13.023Z",
+        "scrapedAt": "2026-12-20T20:54:20.309Z",
         "sort": 3,
         "localImage": "2888099108711.jpg",
         "cityMappings": [
@@ -4833,7 +4833,7 @@
       }
     ],
     "eventCount": 11,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   },
   {
     "cityId": "nanjing",
@@ -4938,7 +4938,7 @@
         "status": "ended",
         "views": 2368,
         "favorites": 69,
-        "scrapedAt": "2026-12-19T20:42:13.023Z",
+        "scrapedAt": "2026-12-20T20:54:20.309Z",
         "sort": 6,
         "localImage": "3886397141111.jpg",
         "cityMappings": [
@@ -4953,6 +4953,6 @@
       }
     ],
     "eventCount": 5,
-    "lastUpdated": "2026-12-19T20:42:22.770Z"
+    "lastUpdated": "2026-12-20T20:54:30.689Z"
   }
 ]
