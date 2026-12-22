@@ -1,7 +1,7 @@
 {
   "totalEvents": 263,
-  "upcomingEvents": 1,
-  "pastEvents": 262,
+  "upcomingEvents": 0,
+  "pastEvents": 263,
   "cityDistribution": {
     "lanzhou": 7,
     "guangzhou": 6,
@@ -19,9 +19,9 @@
     "changji": 2
   },
   "engagementMetrics": {
-    "totalViews": 1185641,
-    "totalFavorites": 31694,
-    "averageViews": 4508,
+    "totalViews": 1186167,
+    "totalFavorites": 31695,
+    "averageViews": 4510,
     "averageFavorites": 121,
     "topViewedEvents": [
       {
@@ -32,17 +32,17 @@
       {
         "id": "9872593983600",
         "title": "Community Day 2026  深圳",
-        "views": 69090
+        "views": 69194
       },
       {
         "id": "6886124412911",
         "title": "灵感开笼 FRESHLY BUILT2026 UG Community Day 广州站",
-        "views": 43623
+        "views": 43962
       },
       {
         "id": "1886960427411",
         "title": "What If Lab万一实验室AI 硬件创意黑客松",
-        "views": 28967
+        "views": 28993
       },
       {
         "id": "3806075715500",
@@ -110,7 +110,7 @@
     "2022/": 57,
     "2021/": 2
   },
-  "lastUpdated": "2026-12-22T00:03:43.433Z",
+  "lastUpdated": "2026-12-22T22:37:48.607Z",
   "processing": {
     "totalRawEvents": 263,
     "duplicatesRemoved": 0,
@@ -122,10 +122,10 @@
     "processedEvents": 263,
     "citiesWithEvents": 14,
     "dataQualityScore": 100,
-    "processedAt": "2026-12-22T00:03:43.435Z"
+    "processedAt": "2026-12-22T22:37:48.609Z"
   },
   "qualityReport": {
-    "timestamp": "2026-12-22T00:03:43.435Z",
+    "timestamp": "2026-12-22T22:37:48.609Z",
     "summary": {
       "originalEventCount": 263,
       "finalEventCount": 263,

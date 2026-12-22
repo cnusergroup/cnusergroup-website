@@ -6,10 +6,10 @@
     "location": "甘肃兰州",
     "url": "https://usergroup.huodongxing.com/event/7891728377400",
     "imageUrl": "https://cdn.huodongxing.com/logo/202612/7891728377400/996192557855111.jpg",
-    "status": "upcoming",
-    "views": 1353,
-    "favorites": 66,
-    "scrapedAt": "2026-12-21T23:59:20.971Z",
+    "status": "ended",
+    "views": 1379,
+    "favorites": 67,
+    "scrapedAt": "2026-12-22T22:37:38.426Z",
     "sort": 1,
     "localImage": "7891728377400.jpg",
     "cityMappings": [
@@ -19,7 +19,7 @@
     "tags": [
       "ai"
     ],
-    "isUpcoming": true,
+    "isUpcoming": false,
     "formattedDate": "2026年12月23日 14:00"
   },
   {
@@ -30,9 +30,9 @@
     "url": "https://usergroup.huodongxing.com/event/6886124412911",
     "imageUrl": "https://cdn.huodongxing.com/logo/202611/6886124412911/666153648356973.jpg",
     "status": "ended",
-    "views": 43623,
+    "views": 43962,
     "favorites": 516,
-    "scrapedAt": "2026-12-21T23:59:20.971Z",
+    "scrapedAt": "2026-12-22T22:37:38.427Z",
     "sort": 2,
     "localImage": "6886124412911.jpg",
     "cityMappings": [
@@ -53,9 +53,9 @@
     "url": "https://usergroup.huodongxing.com/event/2888099108711",
     "imageUrl": "https://cdn.huodongxing.com/logo/202611/2888099108711/396168030070956.jpg",
     "status": "ended",
-    "views": 1872,
+    "views": 1888,
     "favorites": 76,
-    "scrapedAt": "2026-12-21T23:59:20.971Z",
+    "scrapedAt": "2026-12-22T22:37:38.427Z",
     "sort": 3,
     "localImage": "2888099108711.jpg",
     "cityMappings": [
@@ -76,9 +76,9 @@
     "url": "https://usergroup.huodongxing.com/event/1886960427411",
     "imageUrl": "https://cdn.huodongxing.com/logo/202611/1886960427411/886159447415347.jpg",
     "status": "ended",
-    "views": 28967,
+    "views": 28993,
     "favorites": 440,
-    "scrapedAt": "2026-12-21T23:59:20.971Z",
+    "scrapedAt": "2026-12-22T22:37:38.427Z",
     "sort": 4,
     "localImage": "1886960427411.jpg",
     "cityMappings": [
@@ -99,9 +99,9 @@
     "url": "https://usergroup.huodongxing.com/event/4886704627700",
     "imageUrl": "https://cdn.huodongxing.com/logo/202611/4886704627700/226157671307317.jpg",
     "status": "ended",
-    "views": 15429,
+    "views": 15434,
     "favorites": 343,
-    "scrapedAt": "2026-12-21T23:59:20.971Z",
+    "scrapedAt": "2026-12-22T22:37:38.427Z",
     "sort": 5,
     "localImage": "4886704627700.jpg",
     "cityMappings": [
@@ -122,7 +122,7 @@
     "status": "ended",
     "views": 2368,
     "favorites": 69,
-    "scrapedAt": "2026-12-21T23:59:20.971Z",
+    "scrapedAt": "2026-12-22T22:37:38.427Z",
     "sort": 6,
     "localImage": "3886397141111.jpg",
     "cityMappings": [
@@ -145,7 +145,7 @@
     "status": "ended",
     "views": 3281,
     "favorites": 120,
-    "scrapedAt": "2026-12-21T23:59:20.971Z",
+    "scrapedAt": "2026-12-22T22:37:38.427Z",
     "sort": 7,
     "localImage": "4883737638211.jpg",
     "cityMappings": [
@@ -164,9 +164,9 @@
     "url": "https://usergroup.huodongxing.com/event/1884806413500",
     "imageUrl": "https://cdn.huodongxing.com/logo/202610/1884806413500/856144856244161.jpg",
     "status": "ended",
-    "views": 2087,
+    "views": 2092,
     "favorites": 154,
-    "scrapedAt": "2026-12-21T23:59:20.971Z",
+    "scrapedAt": "2026-12-22T22:37:38.427Z",
     "sort": 8,
     "localImage": "1884806413500.jpg",
     "cityMappings": [
@@ -188,9 +188,9 @@
     "url": "https://usergroup.huodongxing.com/event/6882536140700",
     "imageUrl": "https://cdn.huodongxing.com/logo/202610/6882536140700/976129642501192.jpg",
     "status": "ended",
-    "views": 2837,
+    "views": 2842,
     "favorites": 36,
-    "scrapedAt": "2026-12-21T23:59:20.971Z",
+    "scrapedAt": "2026-12-22T22:37:38.427Z",
     "sort": 9,
     "localImage": "6882536140700.jpg",
     "cityMappings": [
@@ -211,9 +211,9 @@
     "url": "https://usergroup.huodongxing.com/event/9872593983600",
     "imageUrl": "https://cdn.huodongxing.com/logo/202608/9872593983600/946097898834170.jpg",
     "status": "ended",
-    "views": 69090,
+    "views": 69194,
     "favorites": 1390,
-    "scrapedAt": "2026-12-21T23:59:20.971Z",
+    "scrapedAt": "2026-12-22T22:37:38.427Z",
     "sort": 10,
     "localImage": "9872593983600.jpg",
     "cityMappings": [
