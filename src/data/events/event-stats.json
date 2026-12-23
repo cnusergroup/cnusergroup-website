@@ -19,9 +19,9 @@
     "changji": 2
   },
   "engagementMetrics": {
-    "totalViews": 1186167,
+    "totalViews": 1186541,
     "totalFavorites": 31695,
-    "averageViews": 4510,
+    "averageViews": 4512,
     "averageFavorites": 121,
     "topViewedEvents": [
       {
@@ -32,17 +32,17 @@
       {
         "id": "9872593983600",
         "title": "Community Day 2026  深圳",
-        "views": 69194
+        "views": 69224
       },
       {
         "id": "6886124412911",
         "title": "灵感开笼 FRESHLY BUILT2026 UG Community Day 广州站",
-        "views": 43962
+        "views": 44200
       },
       {
         "id": "1886960427411",
         "title": "What If Lab万一实验室AI 硬件创意黑客松",
-        "views": 28993
+        "views": 29023
       },
       {
         "id": "3806075715500",
@@ -110,7 +110,7 @@
     "2022/": 57,
     "2021/": 2
   },
-  "lastUpdated": "2026-12-22T22:37:48.607Z",
+  "lastUpdated": "2026-12-23T22:24:41.332Z",
   "processing": {
     "totalRawEvents": 263,
     "duplicatesRemoved": 0,
@@ -122,10 +122,10 @@
     "processedEvents": 263,
     "citiesWithEvents": 14,
     "dataQualityScore": 100,
-    "processedAt": "2026-12-22T22:37:48.609Z"
+    "processedAt": "2026-12-23T22:24:41.334Z"
   },
   "qualityReport": {
-    "timestamp": "2026-12-22T22:37:48.609Z",
+    "timestamp": "2026-12-23T22:24:41.334Z",
     "summary": {
       "originalEventCount": 263,
       "finalEventCount": 263,
