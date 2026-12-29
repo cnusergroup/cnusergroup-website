@@ -1,9 +1,9 @@
 {
-  "totalEvents": 263,
-  "upcomingEvents": 0,
+  "totalEvents": 264,
+  "upcomingEvents": 1,
   "pastEvents": 263,
   "cityDistribution": {
-    "lanzhou": 7,
+    "lanzhou": 8,
     "guangzhou": 6,
     "hefei": 11,
     "shanghai": 33,
@@ -19,35 +19,35 @@
     "changji": 2
   },
   "engagementMetrics": {
-    "totalViews": 1187829,
+    "totalViews": 1189710,
     "totalFavorites": 31695,
-    "averageViews": 4516,
-    "averageFavorites": 121,
+    "averageViews": 4506,
+    "averageFavorites": 120,
     "topViewedEvents": [
       {
         "id": "6857607994600",
         "title": "杭州亚马逊云科技 User Group Community 2026Summer",
-        "views": 72092
+        "views": 72468
       },
       {
         "id": "9872593983600",
         "title": "Community Day 2026  深圳",
-        "views": 69699
+        "views": 69406
       },
       {
         "id": "6886124412911",
         "title": "灵感开笼 FRESHLY BUILT2026 UG Community Day 广州站",
-        "views": 44773
+        "views": 44460
       },
       {
         "id": "1886960427411",
         "title": "What If Lab万一实验室AI 硬件创意黑客松",
-        "views": 29102
+        "views": 29047
       },
       {
         "id": "3806075715500",
         "title": "Community Day 北京站开发者们的夏日聚会",
-        "views": 24164
+        "views": 24230
       }
     ],
     "topFavoritedEvents": [
@@ -79,16 +79,16 @@
     ]
   },
   "mappingStats": {
-    "totalEvents": 263,
-    "mappedEvents": 214,
+    "totalEvents": 264,
+    "mappedEvents": 215,
     "unmappedEvents": 49,
     "mappingsByConfidence": {
-      "high": 214,
+      "high": 215,
       "medium": 0,
       "low": 0
     },
     "mappingsByType": {
-      "province": 214
+      "province": 215
     },
     "unmappedLocations": [
       "广东东莞",
@@ -103,50 +103,50 @@
     ]
   },
   "timeDistribution": {
-    "2026/": 53,
+    "2026/": 54,
     "2025/": 63,
     "2024/": 49,
     "2023/": 39,
     "2022/": 57,
     "2021/": 2
   },
-  "lastUpdated": "2026-12-27T21:41:11.216Z",
+  "lastUpdated": "2026-12-29T01:31:20.785Z",
   "processing": {
-    "totalRawEvents": 263,
+    "totalRawEvents": 264,
     "duplicatesRemoved": 0,
-    "eventsAfterDeduplication": 263,
+    "eventsAfterDeduplication": 264,
     "eventsCleaned": 72,
-    "validEvents": 263,
+    "validEvents": 264,
     "invalidEvents": 0,
     "warningEvents": 17,
-    "processedEvents": 263,
+    "processedEvents": 264,
     "citiesWithEvents": 14,
     "dataQualityScore": 100,
-    "processedAt": "2026-12-27T21:41:11.218Z"
+    "processedAt": "2026-12-29T01:31:20.787Z"
   },
   "qualityReport": {
-    "timestamp": "2026-12-27T21:41:11.218Z",
+    "timestamp": "2026-12-29T01:31:20.787Z",
     "summary": {
-      "originalEventCount": 263,
-      "finalEventCount": 263,
+      "originalEventCount": 264,
+      "finalEventCount": 264,
       "dataQualityScore": 100,
       "processingSteps": {
         "deduplication": {
-          "originalCount": 263,
-          "uniqueCount": 263,
+          "originalCount": 264,
+          "uniqueCount": 264,
           "duplicateCount": 0,
           "duplicateReasons": {}
         },
         "cleaning": {
-          "totalEvents": 263,
+          "totalEvents": 264,
           "cleanedEvents": 72,
           "cleaningStats": {
             "Cleaned title": 72
           }
         },
         "validation": {
-          "totalEvents": 263,
-          "validEvents": 263,
+          "totalEvents": 264,
+          "validEvents": 264,
           "invalidEvents": 0,
           "warningEvents": 17,
           "commonIssues": {
