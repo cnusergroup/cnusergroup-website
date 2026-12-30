@@ -1,8 +1,9 @@
 {
-  "totalEvents": 264,
-  "upcomingEvents": 0,
+  "totalEvents": 265,
+  "upcomingEvents": 1,
   "pastEvents": 264,
   "cityDistribution": {
+    "beijing": 40,
     "lanzhou": 8,
     "guangzhou": 6,
     "hefei": 11,
@@ -11,7 +12,6 @@
     "nanjing": 5,
     "chengdu": 39,
     "xian": 14,
-    "beijing": 39,
     "hangzhou": 7,
     "wuhan": 13,
     "fuzhou": 3,
@@ -19,9 +19,9 @@
     "changji": 2
   },
   "engagementMetrics": {
-    "totalViews": 1190956,
-    "totalFavorites": 31784,
-    "averageViews": 4511,
+    "totalViews": 1192608,
+    "totalFavorites": 31830,
+    "averageViews": 4500,
     "averageFavorites": 120,
     "topViewedEvents": [
       {
@@ -32,17 +32,17 @@
       {
         "id": "9872593983600",
         "title": "Community Day 2026  深圳",
-        "views": 69406
+        "views": 69567
       },
       {
         "id": "6886124412911",
         "title": "灵感开笼 FRESHLY BUILT2026 UG Community Day 广州站",
-        "views": 44500
+        "views": 44557
       },
       {
         "id": "1886960427411",
         "title": "What If Lab万一实验室AI 硬件创意黑客松",
-        "views": 29067
+        "views": 29097
       },
       {
         "id": "3806075715500",
@@ -79,16 +79,16 @@
     ]
   },
   "mappingStats": {
-    "totalEvents": 264,
-    "mappedEvents": 215,
+    "totalEvents": 265,
+    "mappedEvents": 216,
     "unmappedEvents": 49,
     "mappingsByConfidence": {
-      "high": 215,
+      "high": 216,
       "medium": 0,
       "low": 0
     },
     "mappingsByType": {
-      "province": 215
+      "province": 216
     },
     "unmappedLocations": [
       "广东东莞",
@@ -103,6 +103,7 @@
     ]
   },
   "timeDistribution": {
+    "2027/": 1,
     "2026/": 54,
     "2025/": 63,
     "2024/": 49,
@@ -110,43 +111,43 @@
     "2022/": 57,
     "2021/": 2
   },
-  "lastUpdated": "2026-12-29T22:57:00.423Z",
+  "lastUpdated": "2026-12-30T23:36:14.607Z",
   "processing": {
-    "totalRawEvents": 264,
+    "totalRawEvents": 265,
     "duplicatesRemoved": 0,
-    "eventsAfterDeduplication": 264,
+    "eventsAfterDeduplication": 265,
     "eventsCleaned": 72,
-    "validEvents": 264,
+    "validEvents": 265,
     "invalidEvents": 0,
     "warningEvents": 17,
-    "processedEvents": 264,
+    "processedEvents": 265,
     "citiesWithEvents": 14,
     "dataQualityScore": 100,
-    "processedAt": "2026-12-29T22:57:00.424Z"
+    "processedAt": "2026-12-30T23:36:14.609Z"
   },
   "qualityReport": {
-    "timestamp": "2026-12-29T22:57:00.424Z",
+    "timestamp": "2026-12-30T23:36:14.609Z",
     "summary": {
-      "originalEventCount": 264,
-      "finalEventCount": 264,
+      "originalEventCount": 265,
+      "finalEventCount": 265,
       "dataQualityScore": 100,
       "processingSteps": {
         "deduplication": {
-          "originalCount": 264,
-          "uniqueCount": 264,
+          "originalCount": 265,
+          "uniqueCount": 265,
           "duplicateCount": 0,
           "duplicateReasons": {}
         },
         "cleaning": {
-          "totalEvents": 264,
+          "totalEvents": 265,
           "cleanedEvents": 72,
           "cleaningStats": {
             "Cleaned title": 72
           }
         },
         "validation": {
-          "totalEvents": 264,
-          "validEvents": 264,
+          "totalEvents": 265,
+          "validEvents": 265,
           "invalidEvents": 0,
           "warningEvents": 17,
           "commonIssues": {
